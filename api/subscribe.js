@@ -24,7 +24,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         email,
-        listIds: [9148],
+        listIds: [5],   // neue Liste "Waitlist Website"
         updateEnabled: true,
       }),
     })
